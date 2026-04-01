@@ -7,15 +7,23 @@
 <body>
 
 <header>
-  <h1>Scribd Clone</h1>
-  <button onclick="showLogin()">Login</button>
+  <div class="logo">📚 Scribd Clone</div>
+  <div>
+    <button class="login-btn">Login</button>
+  </div>
 </header>
 
-<div class="upload-box">
-  <h2>Upload Document</h2>
+<section class="hero">
+  <h1>Read & Share Documents</h1>
+  <p>Upload PDFs, notes & study material easily</p>
+  <button class="explore-btn">Explore Now</button>
+</section>
+
+<section class="upload-section">
+  <h2>Upload Your Document</h2>
   <input type="file" id="fileInput">
   <button onclick="uploadFile()">Upload</button>
-</div>
+</section>
 
 <div id="viewer"></div>
 
